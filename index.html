@@ -96,7 +96,7 @@
                 channels.forEach(ch => {
                     html += `<a href="https://t.me/${ch}" target="_blank">${tgIcon} @${ch}</a>`;
                 });
-                html += `</div><a href="https://github.com/${window.location.pathname.split('/')[1]}/${window.location.pathname.split('/')[2]}" target="_blank">${githubIcon} GitHub Репозиторий</a>`;
+                html += `</div><a href="https://github.com/skadi-project/free-mtproto" target="_blank">${githubIcon} GitHub Репозиторий</a>`;
                 footer.innerHTML = html;
             } catch (e) {
                 console.error('Не удалось загрузить channels.txt', e);
