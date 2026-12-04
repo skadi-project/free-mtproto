@@ -1,5 +1,25 @@
 [
   {
+    "url": "https://t.me/proxy?server=135.181.74.183&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+    "date": "2026-12-04T06:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "date": "2026-12-04T05:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=bo0ji.co.uk.&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+    "date": "2026-12-04T05:30:00+00:00",
+    "channel": "TProxyRU"
+  },
+  {
+    "url": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "date": "2026-12-04T04:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
     "url": "https://t.me/proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
     "date": "2026-12-03T20:00:00+00:00",
     "channel": "ProxyMTProto"
@@ -41,6 +61,11 @@
   },
   {
     "url": "https://t.me/proxy?server=94.249.148.54&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "date": "2026-12-03T18:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=5.222.55.34&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "date": "2026-12-03T18:00:00+00:00",
     "channel": "ProxyMTProto"
   },
