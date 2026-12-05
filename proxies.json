@@ -1,5 +1,20 @@
 [
   {
+    "url": "https://t.me/proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-04T20:28:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275",
+    "date": "2026-12-04T19:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=pk1.kobonatak.com&port=443&secret=7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ",
+    "date": "2026-12-04T19:30:00+00:00",
+    "channel": "TProxyRU"
+  },
+  {
     "url": "https://t.me/proxy?server=gram.blog&port=853&secret=ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75",
     "date": "2026-12-04T18:30:00+00:00",
     "channel": "ProxyMTProto"
@@ -97,6 +112,16 @@
   {
     "url": "https://t.me/proxy?server=62.238.110.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "date": "2026-12-04T12:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "date": "2026-12-04T12:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "date": "2026-12-04T11:30:00+00:00",
     "channel": "ProxyMTProto"
   },
   {
@@ -222,31 +247,6 @@
   {
     "url": "https://t.me/proxy?server=94.249.148.54&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "date": "2026-12-03T18:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=5.222.55.34&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "date": "2026-12-03T18:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=37.27.244.185&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "date": "2026-12-03T18:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
-    "date": "2026-12-03T17:30:00+00:00",
-    "channel": "TProxyRU"
-  },
-  {
-    "url": "https://t.me/proxy?server=termsnal.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "date": "2026-12-03T17:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
-    "date": "2026-12-03T17:00:00+00:00",
     "channel": "ProxyMTProto"
   }
 ]
