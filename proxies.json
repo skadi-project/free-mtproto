@@ -195,6 +195,11 @@
     "channel": "ProxyMTProto"
   },
   {
+    "url": "https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-05T15:30:00+00:00",
+    "channel": "TProxyRU"
+  },
+  {
     "url": "https://t.me/proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "date": "2026-12-05T15:00:00+00:00",
     "channel": "ProxyMTProto"
@@ -241,11 +246,6 @@
   },
   {
     "url": "https://t.me/proxy?server=167.233.190.213&port=443&secret=3fO4yeP-XRW4oz44NQ7CGC0",
-    "date": "2026-12-05T08:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=46.224.111.156&port=443&secret=3TwTmGAQeGOBC-hNCqTgj2k",
     "date": "2026-12-05T08:00:00+00:00",
     "channel": "ProxyMTProto"
   }
