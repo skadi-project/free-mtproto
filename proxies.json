@@ -1,5 +1,10 @@
 [
   {
+    "url": "https://t.me/proxy?server=62.60.223.20&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-17T20:28:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
     "url": "https://t.me/proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
     "date": "2026-12-17T20:00:00+00:00",
     "channel": "ProxyMTProto"
@@ -25,12 +30,22 @@
     "channel": "ProxyMTProto"
   },
   {
+    "url": "https://t.me/proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "date": "2026-12-17T17:30:00+00:00",
+    "channel": "TProxyRU"
+  },
+  {
     "url": "https://t.me/proxy?server=amber.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced31616d6265722e646f726e61766f6c742e636f6d",
     "date": "2026-12-17T16:30:00+00:00",
     "channel": "ProxyMTProto"
   },
   {
     "url": "https://t.me/proxy?server=65.109.106.179&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
+    "date": "2026-12-17T16:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
     "date": "2026-12-17T16:00:00+00:00",
     "channel": "ProxyMTProto"
   },
@@ -58,6 +73,11 @@
     "url": "https://t.me/proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70",
     "date": "2026-12-17T12:30:00+00:00",
     "channel": "TProxyRU"
+  },
+  {
+    "url": "https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "date": "2026-12-17T12:00:00+00:00",
+    "channel": "ProxyMTProto"
   },
   {
     "url": "https://t.me/proxy?server=sun.dornavolt.com&port=8443&secret=eeacef3237ee0e341cde2b41542daced3173756e2e646f726e61766f6c742e636f6d",
@@ -227,26 +247,6 @@
   {
     "url": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
     "date": "2026-12-16T12:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-    "date": "2026-12-16T11:30:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90",
-    "date": "2026-12-16T11:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=mohsen.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09",
-    "date": "2026-12-16T11:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=dEwmint.sorrelbay.xyz&port=8443&secret=ee375ea1c51c7006b9c3276f31e9f792b2706574726f766963682e7275",
-    "date": "2026-12-16T09:30:00+00:00",
     "channel": "ProxyMTProto"
   }
 ]
