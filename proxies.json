@@ -70,6 +70,11 @@
     "channel": "ProxyMTProto"
   },
   {
+    "url": "https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-16T14:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
     "url": "https://t.me/proxy?server=194.120.230.37&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
     "date": "2026-12-16T13:00:00+00:00",
     "channel": "ProxyMTProto"
@@ -242,11 +247,6 @@
   {
     "url": "https://t.me/proxy?server=85.133.219.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "date": "2026-12-14T19:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-    "date": "2026-12-14T18:30:00+00:00",
     "channel": "ProxyMTProto"
   }
 ]
