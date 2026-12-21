@@ -1,5 +1,20 @@
 [
   {
+    "url": "https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "date": "2026-12-21T05:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-21T05:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+    "date": "2026-12-21T04:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
     "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "date": "2026-12-20T20:28:00+00:00",
     "channel": "ProxyMTProto"
@@ -17,6 +32,11 @@
   {
     "url": "https://t.me/proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872",
     "date": "2026-12-20T19:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+    "date": "2026-12-20T18:30:00+00:00",
     "channel": "ProxyMTProto"
   },
   {
@@ -228,25 +248,5 @@
     "url": "https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "date": "2026-12-19T13:30:00+00:00",
     "channel": "TProxyRU"
-  },
-  {
-    "url": "https://t.me/proxy?server=85.133.219.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "date": "2026-12-19T13:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=prismiris.brenktech.com&port=8443&secret=ee6ae8adf60187af83ce29aca6176506a5707269736d697269732e6272656e6b746563682e636f6d",
-    "date": "2026-12-19T12:30:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "date": "2026-12-19T12:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "date": "2026-12-19T12:00:00+00:00",
-    "channel": "ProxyMTProto"
   }
 ]
