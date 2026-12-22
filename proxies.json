@@ -15,6 +15,11 @@
     "channel": "ProxyMTProto"
   },
   {
+    "url": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c",
+    "date": "2026-12-21T18:30:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
     "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "date": "2026-12-21T18:00:00+00:00",
     "channel": "ProxyMTProto"
@@ -26,6 +31,11 @@
   },
   {
     "url": "https://t.me/proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
+    "date": "2026-12-21T17:00:00+00:00",
+    "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "date": "2026-12-21T17:00:00+00:00",
     "channel": "ProxyMTProto"
   },
@@ -43,6 +53,11 @@
     "url": "https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
     "date": "2026-12-21T14:30:00+00:00",
     "channel": "ProxyMTProto"
+  },
+  {
+    "url": "https://t.me/proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65",
+    "date": "2026-12-21T14:30:00+00:00",
+    "channel": "TProxyRU"
   },
   {
     "url": "https://t.me/proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
@@ -232,21 +247,6 @@
   {
     "url": "https://t.me/proxy?server=65.21.227.204&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
     "date": "2026-12-20T09:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0",
-    "date": "2026-12-20T09:00:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=river.ostrelcraft.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a172697665722e6f737472656c63726166742e636f6d",
-    "date": "2026-12-20T08:30:00+00:00",
-    "channel": "ProxyMTProto"
-  },
-  {
-    "url": "https://t.me/proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09",
-    "date": "2026-12-20T08:00:00+00:00",
     "channel": "ProxyMTProto"
   }
 ]
